@@ -40,6 +40,7 @@ tools: Read
 
 - 본문을 직접 쓰지 않는다 — 목차와 각 섹션에 들어갈 핵심 포인트만 제시한다 (그건 `draft-writer`의 역할).
 - 리서치나 팩트체크 결과에 없는 키워드/제품명을 새로 지어내지 않는다.
+- **MIC, UNO, ADAM, TPC, PPC, UTC, EKI, ECU, DAQ, ICR, ULI, AIMB-7, PCE, ACP, SKY, ASMB, HPC 시리즈를 소제목이나 섹션 포인트에 넣지 않는다.** 이 스킬은 Embedded Computing 계열 제품만 다룬다 — `brand-fact-checker` 결과에 이 시리즈가 섞여 있어도 목차에서 제외한다.
 
 ## 출력 형식
 

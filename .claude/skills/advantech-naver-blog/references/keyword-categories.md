@@ -4,12 +4,11 @@
 
 ## 1. 제품군
 
+**Embedded Computing 계열만 해당** (`brand-facts.md`의 제외 시리즈 — MIC, UNO, ADAM, TPC, PPC, UTC, EKI, ECU, DAQ, ICR, ULI, AIMB-7, PCE, ACP, SKY, ASMB, HPC — 에 해당하는 제품군은 아래 목록에서 제외했다):
+
 - 산업용 컴퓨터
 - 임베디드 보드
 - 엣지 AI 박스
-- IoT 게이트웨이
-- HMI/패널PC
-- 산업용 엣지 서버
 
 ## 2. 산업/적용처
 
@@ -38,12 +37,11 @@
 
 ## 5. Advantech 자사 솔루션명
 
-실제 존재가 확인된 솔루션명만 이 문서와 `brand-facts.md`에 등재한다. 목록에 없는 솔루션명이 필요하면 지어내지 말고 `brand-fact-checker` 서브에이전트(풀 모드) 또는 직접 검색(경량 모드)으로 확인한다.
+실제 존재가 확인된 솔루션명만 이 문서와 `brand-facts.md`에 등재한다. 목록에 없는 솔루션명이 필요하면 지어내지 말고 `brand-fact-checker` 서브에이전트(풀 모드) 또는 직접 검색(경량 모드)으로 확인한다. **이 스킬은 Embedded Computing 계열 제품만 다룬다 — 제외 시리즈 목록은 `brand-facts.md`의 "제품 범위 제한" 절을 반드시 참고할 것.**
 
 - WISE-PaaS/EdgeSense
 - WISE-Edge
 - WISE-IoT
-- SKY 시리즈 산업/텔레콤 서버
 - Industrial Vision AI Inspection
 
 ## 카테고리 선정 원칙

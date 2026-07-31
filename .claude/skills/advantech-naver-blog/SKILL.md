@@ -60,6 +60,10 @@ Advantech 블로그는 반복적인 홍보 문구가 아니라, 현장 엔지니
 5. 도입 효과 또는 실무 체크포인트 요약
 6. 마무리 — 관련 제품/자료 링크, 문의 유도 문구
 
+## 제품 범위 — Embedded Computing 계열만
+
+이 스킬은 **Embedded Computing 기반 제품만** 원고에 등장시킨다. 다음 시리즈는 실존 여부와 무관하게 원고·목차·비교표에서 제외한다: **MIC, UNO, ADAM, TPC, PPC, UTC, EKI, ECU, DAQ, ICR, ULI, AIMB-7, PCE, ACP, SKY, ASMB, HPC**. 자세한 내용과 대체 기준은 `references/brand-facts.md`의 "제품 범위 제한" 절을 참고. 풀 모드에서는 `brand-fact-checker`·`outline-writer`·`draft-writer`·`qa-reviewer` 각 단계에서 이 제외 목록을 반복 점검하도록 이미 지침이 들어가 있다. 경량 모드에서는 직접 이 목록과 대조해서 제외한다.
+
 ## 사실 확인 원칙 — 절대 지어내지 않는다
 
 Advantech 제품명, 솔루션명, 스펙, 인증, 수치는 **확인되지 않으면 쓰지 않는다**. `references/brand-facts.md`에 확인된 솔루션명 목록이 있지만 이것도 전부는 아니다. 목록에 없는 제품/스펙이 필요하면:

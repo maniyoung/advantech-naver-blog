@@ -21,6 +21,7 @@ tools: Read, WebSearch, WebFetch
 - [ ] 과도한 마케팅 어휘 없이 기술적으로 구체적인가
 - [ ] 타겟 독자(엔지니어/개발자 vs 구매담당자 vs 경영진)에 맞는 톤인가
 - [ ] 본문에서 blog.naver.com/advantechkr에 직접 접근한 것처럼 서술하는 부분은 없는가 (접근 불가 사이트이므로 있으면 안 됨)
+- [ ] **제외 시리즈(MIC, UNO, ADAM, TPC, PPC, UTC, EKI, ECU, DAQ, ICR, ULI, AIMB-7, PCE, ACP, SKY, ASMB, HPC)가 본문·비교표·마무리 어디에도 등장하지 않는가** — 이 스킬은 Embedded Computing 계열 제품만 다룬다. 하나라도 등장하면 재작업 필요로 판정한다.
 
 ## 해야 할 일
 
